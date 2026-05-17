@@ -13,6 +13,15 @@ To effectively address the crisis, this analysis focuses on answering two major 
 2. **Targeted Interventions:** What are the specific failure points for each water source type, and how can we prioritize solutions for the most vulnerable provinces and towns?
 
 ---
+## Dashboards 
+
+<img width="703" height="385" alt="% sources per provices" src="https://github.com/user-attachments/assets/0ad53832-50fb-4b88-90e0-2aa212195209" />
+
+---
+
+<img width="605" height="340" alt="Hawassa&#39;s towns water sources" src="https://github.com/user-attachments/assets/c07262dd-d56e-4061-853c-6fa573b20314" />
+
+---
 
 ## 🛠️ Tech Stack & Tools
 * **Database Management & Querying:** MySQL Workbench (Complex joins, views, window functions, and temporary tables)
